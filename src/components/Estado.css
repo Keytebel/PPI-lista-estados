@@ -1,0 +1,35 @@
+.estado-card {
+  background-color: #ffffff;
+  border: 1px solid #dbe3ea;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.estado-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.estado-sigla {
+  display: inline-block;
+  background-color: #2563eb;
+  color: white;
+  font-size: 1.4rem;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.estado-card h2 {
+  margin: 0 0 8px;
+  color: #1e293b;
+  font-size: 1.25rem;
+}
+
+.estado-card p {
+  margin: 0;
+  color: #64748b;
+}
